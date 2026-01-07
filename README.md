@@ -1,5 +1,23 @@
 ![Base](logo.webp)
 
+# Brand Kit
+
+This project is designed to help you manage brand assets and integrate them into your applications.
+
+## Project Structure
+
+- `assets/` - Contains images, logos, and other media files related to the brand.
+- `styles/` - Contains stylesheets and design guidelines.
+- `components/` - Reusable UI components used in the brand’s applications.
+
+## Setup Instructions
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/malware-rucks0q/brand-kit.git
+   cd brand-kit
+
+
 # Base brand-kit
 
 This repo contains [brand](guides/brand-guide.pdf) and [editorial style](guides/editorial-style-guide.md) guides for Base.
